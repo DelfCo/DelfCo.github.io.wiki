@@ -1,6 +1,14 @@
 # How to do the thing
 This is a short description of what this procedure is going to guide you through doing.
 
+A procedure page should cover exactly one procedure. If you have multiple, related procedures to discuss, create a page that's not a procedure page, have your discussion there, and link to the various relevant procedures from that page. For example, if you want to explain how to do a thing using different frameworks, create one procedure for how to do the thing in Framework X, and another procedure for how to do the thing in Framework Z. Then create a general page about doing the thing that explains the considerations for choosing X or Z, and have links to both the procedures, each from the appropriate section.
+
+Something like the following:
+
+How you do the thing depends on which framework you're using.
+* If you're using Framework X, then see [How to do the thing with Framework X](framework-x-page).
+* If you're using Framework Z, then see [How to do the thing with Framework Z](framework-z-page).
+
 ## Prerequisites
 This is a list of things you need to have done before you can do this thing.
 If possible, there should be links to procedures for doing the prerequisite things.
